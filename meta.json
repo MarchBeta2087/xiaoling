@@ -1,0 +1,26 @@
+{
+  "title": "小铃",
+  "version_tag": "v9.0-alpha1",
+  "type": "project",
+  "children": [
+    { "name": "profile.md", "type": "file" },
+    { "name": "pet_phrase.md", "type": "file" },
+    { "name": "main_abilities.md", "type": "file" },
+    { "name": "life_experience.md", "type": "file" },
+    { "name": "current_situation.md", "type": "file" },
+    { "name": "future_plans.md", "type": "file" },
+    { "name": "details.md", "type": "file" },
+    {
+      "name": "related_figures",
+      "title": "部分相关人物",
+      "type": "directory",
+      "children": [
+        { "name": "family_members.md", "type": "file" },
+        { "name": "teachers.md", "type": "file" },
+        { "name": "x11_boost.md", "type": "file" },
+        { "name": "namesakes.md", "type": "file" }
+      ]
+    },
+    { "name": "diaries.md", "type": "file" }
+  ]
+}
