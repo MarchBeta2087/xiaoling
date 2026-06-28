@@ -31,11 +31,11 @@
 - C++：了解，但感觉很复杂，用 C++ 写过的程序寥寥无几。
 - Java：了解，但几乎只会用 `while`、`if-else` 等等。
 - Haskell：了解，但几乎只会用 `map`、`fliter`、`tail`、`head`、`fst`、`snd`、`take`、`repeat` ，简单的 `print`、`putStrLn` 用法、以及简单的无限序列、匿名函数等等。
-- JavaScript：了解，但不熟悉，大概只会“Hello, World!”
+- JavaScript：了解，但不熟悉，大概只会“Hello, World!”，偶尔会通过 B 站或书籍自学。
 - TypeScript：了解，但完全不会写。
 - Rust：了解，但完全不会写。
 - Lisp（Common Lisp）：了解，但完全不会写。
-- Go：了解，但完全不会写。
+- Go：了解，但完全不会写，偶尔会通过 B 站或书籍自学。
 
 ## 其他的电脑操作能力
 
