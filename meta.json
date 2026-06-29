@@ -1,6 +1,6 @@
 {
   "title": "小铃",
-  "version_tag": "v9.0-beta4",
+  "version_tag": "v9.0-beta5",
   "type": "project",
   "children": [
     { "name": "profile.md", "type": "file" },
