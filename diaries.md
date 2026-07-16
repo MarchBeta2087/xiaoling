@@ -795,7 +795,7 @@ DDMarco：行。钱哪来？
 
 我：我打算带腊肉和粽子过去。腊肉是四月份的时候姑姑从广西寄过来的，五斤；粽子是 6 月 19 日到 6 月 21 日，也就是五月初五到初七这三天，我跟我妈一起包好的，加的是咸蛋黄和猪肉，我打算带八斤半，总共二十六个。
 
-我：另外，我妈还给我带了两件新 T 恤，两件短裤，四套内衣裤，一条浴巾，一瓶 1kg 的海飞丝怡神冰凉型薄荷洗发露，一瓶 1.5kg 的珍维丝薄荷劲爽沐浴露，还有牙刷、牙膏、牙杯、洗脸巾，以及两瓶蓝月亮洗衣液，每瓶是 500g。她还给洗发露、沐浴露、洗衣液的瓶身都贴上了标签，写着“陈佳玲”。
+我：另外，我妈还给我带了两件新 T 恤，两套新睡衣，两件短裤，四套内衣裤，一条浴巾，一瓶 1kg 的海飞丝怡神冰凉型薄荷洗发露，一瓶 1.5kg 的珍维丝薄荷劲爽沐浴露，还有牙刷、牙膏、牙杯、洗脸巾，以及两瓶蓝月亮洗衣液，每瓶是 500g。她还给洗发露、沐浴露、洗衣液的瓶身都贴上了标签，写着“陈佳玲”。
 
 抹茶莉丝芙：那你火车票买了没？
 
@@ -1079,3 +1079,531 @@ main = do
 抹茶莉丝芙：天哪......我如果没记错的话，我三代以内全都在山东，我和我爸妈都在威海，爷爷和奶奶也在威海，伯父在青岛，姑姑在济南。
 
 我：我和我爸妈都在嘉兴，爷爷和奶奶早在 2016 年就已经去世了，外公、外婆、姑姑、伯父还在桂平。
+
+## 2026 年 7 月 13 日 星期一
+
+我：美菱，我今天早上掌握了仰泳，而且我能一口气游 60 米！
+
+抹茶莉丝芙：哇，小铃可真棒！你下的是多深的池子？
+
+我：1.2 米。我记得旁边还有个 1.8 米的，我刚下课就到那个 1.8 米的池子里泡了五分钟。
+
+抹茶莉丝芙：小铃，那教练有没有察觉到？
+
+我：没有。那时候教练休息了，我还想象自己是一只海豚，在那里潜水。
+
+抹茶莉丝芙：哇，你终于要从萝莉兔子铃铃变成萝莉海豚铃铃了？
+
+我：我不是萝莉！我都已经 17 岁了！不过有好几个二十几岁的男生看到了我在水下的身影，吓得赶紧上岸。
+
+抹茶莉丝芙：天哪......
+
+我：美菱，我还跟你说，我下午两点回去之后，做了好多布丁呢！
+
+抹茶莉丝芙：有多少？用什么做的？
+
+我：焦糖层用的是细砂糖 240g，冷水 110ml，热水 130ml；布丁液用的是鸡蛋 14 个，细砂糖 140g，牛奶 1.6L，淡奶油 240ml；另外还加了西瓜汁、菠萝汁。
+
+我：细砂糖总共 380g，花了 6 块钱；水 240ml，花了 2 块钱；鸡蛋 14 个，花了 12 块钱；牛奶 1.6L，花了 56 块钱；淡奶油 240ml，花了 10 块钱；另外还加了 150ml 西瓜汁和 200ml 菠萝汁，西瓜汁花了 3 块钱，菠萝汁花了 5 块钱，另外还用了 3 度电，电费两块一。加在一起总共是九十六块一，做了 20 个布丁――6 个原味，8 个菠萝味，6 个西瓜味，总重量是 3.2kg，每一百克成本是 3.003125 元。
+
+抹茶莉丝芙：那你做这么多布丁，打算怎么处理？
+
+我：辉宇 18 号要来，他打算 18 号和 19 号待在嘉兴，19 号那天我要送给他 5 个布丁。然后 23 号我还要把剩下 15 个布丁带去：5 个送给你，5 个送给静萱，还有 5 个我自己吃。
+
+## 2026 年 7 月 15 日 星期三
+
+今天我想到了这么一段代码，是关于披萨的：
+
+```haskell
+data Amount = IntegerAmount Integer | DoubleAmount Double
+
+data Ingredient = Ingredient {name :: String, amount :: Amount, unit :: String, unitCost :: Double}
+
+data Flour = Flour Ingredient
+data Yeast = Yeast Ingredient
+data Cheese = Cheese Ingredient
+data Filling = Filling Ingredient
+data Seasoning = Seasoning Ingredient
+data SauceIngredient = SauceIngredient Ingredient
+
+data Dough = Dough {flour :: Flour, yeast :: Yeast, seasoningList :: [Seasoning]}
+data Sauce = Sauce {sauceIngredientList :: [SauceIngredient]}
+
+data PizzaRecipe = PizzaRecipe {dough :: Dough, cheese :: Cheese, sauce :: Sauce, fillingList ::[Filling]}
+
+data Temperature = Celsius Double | Fahrenheit Double
+data Duration = Minutes Double
+data BakingStep where
+  Preheat :: Temperature -> Duration -> BakingStep
+  Knead   :: Maybe Temperature -> Duration -> BakingStep
+  Rest    :: Maybe Temperature -> Duration -> BakingStep
+  Bake    :: Temperature -> Duration -> BakingStep
+  Cool    :: Maybe Temperature -> Duration -> BakingStep
+
+data Diameter = Centimeter Double | Inch Double
+data Weight = Gram Double | Ounce Double
+data Currency = Currency {amount :: Amount, currencyType :: String}
+
+data Pizza = Pizza {name :: String, pizzaRecipe :: PizzaRecipe, diameter :: Diameter, weight :: Weight, price :: Currency, bakingSteps :: [BakingStep]}
+```
+
+我跟大家讲，我打算这么做披萨。当然，做饭这方面我不是很专业，朝轩跟我吐槽，`Amount` 用 `IntegerAmount` 和 `DoubleAmount` 不太优雅。可以考虑用 `Rational` 来表示精确的有理数，或者干脆用一个统一的 `Quantity` 类型，配合 `Unit` 来避免单位错误。
+
+Ace2Pink，也就是王欣雨，虽然她不太懂代码（最多只会写 Python），但她跟我讲，从西点师的角度，这段代码缺了很关键的东西：`BakingStep` 里面没有“发酵”（`Fermentation`）！她说，做披萨面团，揉面之后要醒发（第一次发酵），整形之后还要二次发酵。代码里只有一个 `Rest` ，这太笼统了，而且 `Cheese` 直接放在` PizzaRecipe` 里，但实际操作中，有些奶酪是进烤箱前撒的，有些是烤到一半加的，还有些是出炉后点缀的。这个模型没有区分。还有，酱料里的番茄酱（Tomato Sauce）和青酱（Pesto）完全是两种处理方式，这里全用` SauceIngredient` 包在一起，丢失了语义。
+
+接下来，我还想了一下，要不建个仓库？
+
+于是，我创建了这样一个仓库：
+
+| 属性 | 内容 |
+| ---- | ---- |
+| Owner | `FuranMeow`（取自我的 B 站名“芙兰喵喵-小粉兔”） |	
+| Repo | `cuisine-domain-model` |
+| Description | `把食谱写成代码，让厨房也有类型安全。从披萨开始，覆盖布丁、炸鸡腿和荷包蛋。` |
+| License | MIT |
+| Default Branch | `main`（Haskell 实现） |
+| Side Branches | `language/python`, `language/typescript`, `language/lua`, `language/rust`, `language/go`, `language/java`, `language/javascript`, `language/common-lisp` |
+
+README.md 是这样的：
+
+````markdown
+# 🍕 Cuisine Domain Model
+
+[![Haskell CI](https://github.com/FuranMeow/cuisine-domain-model/actions/workflows/ci-hs.yml/badge.svg?branch=main)](https://github.com/FuranMeow/cuisine-domain-model/actions/workflows/ci-hs.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> "把食谱写成代码，让厨房也有类型安全。"  
+> ——秀洲区的陈佳玲，一个想为"中国开源"添一行代码的高中生
+
+## 动机
+
+2026 年暑假，我决定在 **10 月之前学会做披萨**。
+作为一名 Haskell 初学者，我发现用类型系统建模厨房领域非常有趣：
+
+- 用 `newtype` 保证不会把 `Flour` 当成 `Cheese`
+- 用 `Rational` 精确计算成本，避免浮点误差（就像我的[布丁账本](docs/pudding-ledger.md)）
+- 用 GADT 描述烘焙流程，让"预热必须有温度"成为编译期约束
+
+本项目从 **披萨** 开始，但目标是覆盖所有我喜欢的菜：焦糖布丁、炸鸡腿、荷包蛋……
+
+## 多语言实现
+
+| 语言 | 分支 | 状态 | 维护者 |
+|------|------|------|--------|
+| Haskell | `main` | ✅ 核心实现 | [@FuranMeow](https://github.com/FuranMeow) |
+| Python | `language/python` | 🚧 进行中 | [@FuranMeow](https://github.com/FuranMeow) |
+| TypeScript | `language/typescript` | 🚧 进行中 | [@CrystalKinomoto65](https://github.com/CrystalKinomoto65) |
+| Lua | `language/lua` | 📋 计划中 | [@FuranMeow](https://github.com/FuranMeow) |
+| Rust | `language/rust` | 📋 计划中 | 招募中 |
+| Go | `language/go` | 📋 计划中 | [@WeihaiMatcha](https://github.com/WeihaiMatcha) |
+| Java | `language/java` | 📋 计划中 | [@CrystalKinomoto65](https://github.com/CrystalKinomoto65) |
+| JavaScript | `language/javascript` | 📋 计划中 | [@CrystalKinomoto65](https://github.com/CrystalKinomoto65) |
+| Common Lisp | `language/common-lisp` | 📋 计划中 | [@Monad-Huang](https://github.com/Monad-Huang) |
+
+> 💡 如果你想添加新语言分支，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 快速开始（Haskell）
+
+```bash
+git clone https://github.com/FuranMeow/cuisine-domain-model.git
+cd cuisine-domain-model
+stack test
+```
+
+## 核心设计
+
+1. 精确的金额系统
+使用 `Rational` 而非 `Double`，避免"0.1 + 0.2 ≠ 0.3"的悲剧发生在我的成本计算里。
+
+2. 零开销的类型区分
+
+```haskell
+newtype Flour = Flour Ingredient
+newtype Cheese = Cheese Ingredient
+```
+
+编译器区分，运行时无额外成本。
+
+3. 完整的烘焙流程（含发酵）
+感谢 [@Ace2Pink](https://github.com/Ace2Pink) 指出：原模型缺少发酵步骤！现已补充：
+- `Ferment`（发酵，带温度、时长、目的说明）
+- `Shape`（整形）
+- `ParBake`（预烤）
+
+4. 成本计算
+
+```haskell
+totalCost :: [Ingredient] -> Currency
+```
+
+支持按 100g 或者其他重量单位加权平均，直接输出我的"披萨账本"。
+
+## 文档
+
+- [架构设计](docs/ARCHITECTURE.md)
+- [披萨入门指南](docs/pizza-guide.md)（写给和我一样的新手）
+- [布丁账本迁移笔记](docs/pudding-ledger.md)
+- [Haskell 学习笔记](docs/learning-haskell.md)（记录我从 `map`/`filter` 到 GADT 的踩坑历程）
+
+## 致谢
+
+感谢 X11 Boost 的各位：
+
+- [Monad 黄](https://github.com/Monad-Huang)：指导我使用 GADT 和 `newtype`，并承诺贡献 Common Lisp 实现
+- [Ace2Pink](https://github.com/Ace2Pink)：从西点师角度指出发酵温度曲线的重要性
+- [CrystalKinomoto65](https://github.com/CrystalKinomoto65)：建议多语言实现，让前端和后端共享领域模型
+- [抹茶莉丝芙](https://github.com/WeihaiMatcha)：提醒我海鲜披萨的鱿鱼处理细节
+
+## 许可证
+
+[MIT](LICENSE) © 2026 陈佳玲 (Jialing Chen)
+
+> "我希望有一天，搜索'陈佳玲'时，能看到一个精通 Linux 和开源技术的名字。"
+
+````
+
+然后这是目录结构（`main` 分支）
+
+```plaintext
+
+cuisine-domain-model/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── bug_report.md
+│   │   ├── feature_request.md
+│   │   ├── new_dish.md          # 提议新菜品
+│   │   └── translation.md       # 多语言实现同步
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── workflows/
+│       ├── ci-hs.yml            # Stack + Hspec
+│       ├── ci-py.yml
+│       └── ci-ts.yml
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── pizza-guide.md
+│   ├── pudding-ledger.md        # 从 37 条布丁记录迁移而来
+│   └── learning-haskell.md      # 学习日记
+├── src/
+│   ├── Cuisine/
+│   │   ├── Core/
+│   │   │   ├── Amount.hs        # Rational 精确算术
+│   │   │   ├── Unit.hs          # 单位系统（克、千克、毫升、茶匙，此外还可以设置更多自定义单位）
+│   │   │   ├── Currency.hs      # 货币类型（CNY/USD/EUR），支持汇率转换
+│   │   │   ├── Ingredient.hs    # 食材（含可选营养成分）
+│   │   │   └── Nutrition.hs     # 卡路里、蛋白质、脂肪、碳水
+│   │   ├── Dish/
+│   │   │   ├── Pizza.hs         # 披萨领域模型（核心）
+│   │   │   └── Pudding.hs       # 焦糖布丁（我的最爱）
+│   │   ├── Process/
+│   │   │   ├── Baking.hs        # GADT 烘焙步骤
+│   │   │   └── Cooking.hs       # 通用烹饪步骤（煎、炸、蒸）
+│   │   └── Utils/
+│   │       └── Calculation.hs   # 成本计算、加权平均、营养汇总
+│   └── Main.hs                  # CLI 入口：输入食谱，输出成本
+├── test/
+│   ├── Spec.hs
+│   └── Cuisine/
+│       ├── PizzaSpec.hs
+│       ├── PuddingSpec.hs
+│       └── CalculationSpec.hs
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+├── ROADMAP.md
+├── package.yaml
+├── stack.yaml
+└── hie.yaml
+
+```
+
+然后这是核心 Haskell 代码（改进版），我选出了一部分展示：
+
+`src/Cuisine/Core/Amount.hs`
+
+```haskell
+{-# LANGUAGE GeneralizedNewtypeDeriving #-}
+
+module Cuisine.Core.Amount where
+
+import Data.Ratio (Rational)
+
+-- | 使用 Rational 避免浮点误差。
+-- 布丁账本里那些 7.50877193 元的诡异数字，我受够了。
+newtype Amount = Amount { unAmount :: Rational }
+  deriving (Eq, Ord, Num, Fractional, Real, RealFrac)
+
+instance Show Amount where
+  show (Amount r) = show (fromRational r :: Double)
+```
+
+`src/Cuisine/Core/Currency.hs`
+
+```haskell
+module Cuisine.Core.Currency where
+
+import Cuisine.Core.Amount
+
+data CurrencyType = CNY | USD | EUR | JPY
+  deriving (Eq, Show, Enum, Bounded)
+
+data Currency = Currency
+  { amount :: Amount
+  , currencyType :: CurrencyType
+  } deriving (Eq, Show)
+
+-- | 汇率转换（纯函数，无副作用）
+exchange :: CurrencyType -> CurrencyType -> Amount -> Amount
+exchange from to amt
+  | from == to = amt
+  | otherwise  = amt * Amount (toRational rate)
+  where
+    -- 近似汇率，硬编码供演示
+    rate = case (from, to) of
+      (CNY, USD) -> 0.138
+      (USD, CNY) -> 7.24
+      (CNY, EUR) -> 0.127
+      _          -> 1.0
+```
+
+`src/Cuisine/Dish/Pizza.hs`
+
+```haskell
+module Cuisine.Dish.Pizza where
+
+import Cuisine.Core.Ingredient
+import Cuisine.Process.Baking
+
+-- | 零开销包装，编译器保证类型安全
+newtype Flour = Flour Ingredient deriving (Eq, Show)
+newtype Yeast = Yeast Ingredient deriving (Eq, Show)
+newtype Cheese = Cheese Ingredient deriving (Eq, Show)
+newtype Filling = Filling Ingredient deriving (Eq, Show)
+newtype Seasoning = Seasoning Ingredient deriving (Eq, Show)
+newtype SauceIngredient = SauceIngredient Ingredient deriving (Eq, Show)
+
+-- | 发酵步骤（Ace2Pink 强烈要求添加）
+data FermentationStep = FermentationStep
+  { fTemp     :: Temperature
+  , fDuration :: Duration
+  , fPurpose  :: String  -- e.g. "第一次发酵", "二次发酵"
+  } deriving (Eq, Show)
+
+data Dough = Dough
+  { flour         :: Flour
+  , yeast         :: Yeast
+  , waterTemp     :: Temperature
+  , waterAmount   :: Amount
+  , seasoningList :: [Seasoning]
+  , fermentation  :: [FermentationStep]  -- 不能为空！至少一次发酵
+  } deriving (Eq, Show)
+
+data SauceBase = TomatoBase | PestoBase | CreamBase
+  deriving (Eq, Show)
+  -- NOTE: 我讨厌番茄，但披萨酱是例外。见 Issue #7。
+
+data Sauce = Sauce
+  { base            :: SauceBase
+  , ingredientList  :: [SauceIngredient]
+  } deriving (Eq, Show)
+
+data PizzaRecipe = PizzaRecipe
+  { dough       :: Dough
+  , cheese      :: Cheese
+  , sauce       :: Sauce
+  , fillingList :: [Filling]
+  , preBake     :: Maybe (Duration, Temperature)  -- 预烤饼底
+  } deriving (Eq, Show)
+
+data Pizza = Pizza
+  { name        :: String
+  , recipe      :: PizzaRecipe
+  , diameter    :: Diameter
+  , weight      :: Weight
+  , price       :: Currency
+  , bakingSteps :: [BakingStep]
+  , yield       :: Int  -- 几人份
+  } deriving (Eq, Show)
+```
+
+`src/Cuisine/Process/Baking.hs`
+
+```haskell
+{-# LANGUAGE GADTs #-}
+
+module Cuisine.Process.Baking where
+
+data Temperature = Celsius Double | Fahrenheit Double
+  deriving (Eq, Show)
+
+toCelsius :: Temperature -> Double
+toCelsius (Celsius c)   = c
+toCelsius (Fahrenheit f) = (f - 32) * 5 / 9
+
+data Duration = Minutes Double | Hours Double
+  deriving (Eq, Show)
+
+toMinutes :: Duration -> Double
+toMinutes (Minutes m) = m
+toMinutes (Hours h)   = h * 60
+
+-- | GADT 精确描述每一步
+data BakingStep where
+  Preheat   :: Temperature -> Duration -> BakingStep
+  Knead     :: Maybe Temperature -> Duration -> BakingStep
+  Rest      :: Maybe Temperature -> Duration -> BakingStep
+  Ferment   :: Temperature -> Duration -> String -> BakingStep
+  Shape     :: Duration -> BakingStep
+  Bake      :: Temperature -> Duration -> BakingStep
+  Cool      :: Maybe Temperature -> Duration -> BakingStep
+  deriving Show
+```
+
+`src/Cuisine/Utils/Calculation.hs`
+
+```haskell
+module Cuisine.Utils.Calculation where
+
+import Cuisine.Core.Ingredient
+import Cuisine.Core.Currency
+
+-- | 计算食材总成本（类似我的布丁账本）
+totalCost :: [Ingredient] -> Currency
+totalCost [] = Currency 0 CNY
+totalCost (i:is) = unitCost i `addCurrency` totalCost is
+  where
+    addCurrency (Currency a1 t1) (Currency a2 t2)
+      | t1 == t2  = Currency (a1 + a2) t1
+      | otherwise = error "Currency mismatch! Use exchange first."
+
+-- | 加权平均价（每 100g）
+averageCostPer100g :: [Ingredient] -> Maybe Amount
+averageCostPer100g [] = Nothing
+averageCostPer100g is = Just $ totalValue / totalWeight
+  where
+    totalValue = sum [ unitCostAmt i * weightAmt i | i <- is ]
+    totalWeight = sum [ weightAmt i | i <- is ]
+    unitCostAmt i = amount (unitCost i)
+    weightAmt i = amount (amount i)
+```
+
+`test/Cuisine/PizzaSpec.hs`
+
+```haskell
+module Cuisine.PizzaSpec where
+
+import Test.Hspec
+import Cuisine.Core.Ingredient
+import Cuisine.Dish.Pizza
+
+spec :: Spec
+spec = describe "Pizza Domain Model" $ do
+  it "编译器应阻止将 Flour 当作 Cheese 使用" $ do
+    let flour = Flour $ Ingredient "高筋面粉" 500 Gram (Currency 5.0 CNY) Nothing
+    -- 以下代码无法编译，这正是我们想要的：
+    -- let wrong = flour == Cheese flour
+    True `shouldBe` True
+
+  it "应正确计算玛格丽特披萨成本" $ do
+    let flour = Flour $ Ingredient "00粉" 300 Gram (Currency 3.0 CNY) Nothing
+    let cheese = Cheese $ Ingredient "马苏里拉" 200 Gram (Currency 16.0 CNY) Nothing
+    -- ... 更完整的测试
+    pending "欢迎补充"
+```
+
+---
+
+其他语言分支示例如下：
+
+`language/python` 分支
+
+```python
+from dataclasses import dataclass
+from decimal import Decimal
+from enum import Enum, auto
+from typing import Optional, List
+
+class Unit(Enum):
+    GRAM = auto()
+    MILLILITER = auto()
+    PIECE = auto()
+
+@dataclass(frozen=True)
+class Ingredient:
+    name: str
+    amount: Decimal  # 用 Decimal 对标 Haskell 的 Rational
+    unit: Unit
+    unit_cost: Decimal
+    # Python 没有 newtype，只能用 dataclass 模拟
+```
+
+`language/typescript` 分支（CrystalKinomoto65 维护）
+
+```typescript
+// 前端友好的 readonly 接口
+interface Ingredient {
+  readonly name: string;
+  readonly amount: number;
+  readonly unit: Unit;
+  readonly unitCost: Currency;
+}
+
+type Flour = Ingredient & { _brand: 'Flour' };
+type Cheese = Ingredient & { _brand: 'Cheese' };
+// 用交叉类型模拟 newtype
+```
+
+`language/common-lisp` 分支（Monad 黄承诺贡献）
+
+```lisp
+;; 计划中，Monad 黄说要用 CLOS 的 :around 方法模拟 GADT
+(defclass ingredient ()
+  ((name :initarg :name :reader ingredient-name)
+   (amount :initarg :amount :reader ingredient-amount)))
+```
+
+---
+
+然后，这是社区治理文件：
+
+`.github/ISSUE_TEMPLATE/new_dish.md`
+
+```markdown
+
+---
+name: 新菜品提案
+about: 提议添加新的菜品领域模型
+title: "[DISH] "
+labels: enhancement
+---
+
+## 菜品名称
+<!-- 比如：焦糖布丁 -->
+
+## 为什么添加
+<!-- 小铃喜欢布丁！ -->
+
+## 核心实体
+<!-- Custard, Caramel, Mold... -->
+
+## 参考食谱
+<!-- 链接或文字描述 -->
+```
+
+最后是 `CONTRIBUTING.md`（节选）
+
+```markdown
+## 提交 Issue
+
+- 🐛 **Bug 报告**：模型与现实厨房不符
+- 🍰 **新菜品**：我想添加焦糖布丁！
+- 🌐 **新语言**：我想用 Rust 实现！
+
+## 注意事项
+
+- 请保持友好，我们是一个像 X11 Boost 一样温暖的社区
+- 高中生水平有限，如果代码有错误，请温柔地指出
+- **禁止提交包含番茄的食谱**（个人原因，见 [#7](https://github.com/FuranMeow/cuisine-domain-model/issues/7)）
+```
+
+做到这里已经是 21 点了，我写完这篇日记就去睡。

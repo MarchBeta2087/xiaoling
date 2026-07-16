@@ -1,0 +1,6 @@
+*
+!.git/
+!.related_figures/
+!*.md
+!meta.json
+!.gitignore
