@@ -17,7 +17,7 @@
 
 ## 烹饪能力
 
-烹饪能力一般，会切菜，熟练使用电磁炉、烤箱、平底锅、电饭煲、微波炉。最拿手的是煎荷包蛋、炸鸡腿、醉虾。计划在未来三个月内（2026 年 10 月之前）学会做焦糖布丁和披萨。
+烹饪能力一般，会切菜，熟练使用电磁炉、烤箱、平底锅、电饭煲、微波炉。最拿手的是煎荷包蛋、炸鸡腿、醉虾。后来，她又学会了自己做焦糖布丁，并且在 2026 年 9 月还第一次成功做出了披萨。
 
 ## 家务能力
 
@@ -32,7 +32,7 @@
 - Java：了解，但几乎只会用 `while`、`if-else` 等等。
 - Haskell：了解，但几乎只会用 `map`、`filter`、`tail`、`head`、`fst`、`snd`、`take`、`repeat`，简单的 `print`、`putStrLn` 用法、以及简单的无限序列、匿名函数等等。值得一提的是，小铃有时候写代码会紧张，不小心打错字母，比如把 `filter` 打成 `fliter`。
 - JavaScript：了解，但刚熟悉，2026 年 7 月以前大概只会“Hello, World!”，偶尔会通过 B 站或书籍自学。如今已能够写简单的网页交互。
-- TypeScript：了解，但完全不会写。
+- TypeScript：了解，但只是会一点，往往还得靠 DeepSeek 才能写出来。
 - Rust：了解，但完全不会写。
 - Lisp（Common Lisp）：了解，但完全不会写。
 - Go：了解，但完全不会写，偶尔会通过 B 站或书籍自学。
@@ -46,12 +46,13 @@
 - 画图软件：熟练使用 GIMP，做一些简单的海报没问题。
 - 网页设计：会做一些简单的 HTML + CSS + JS 网页，从 2026 年 7 月开始也能用 Vue 做网页。
 - 电脑组装：基本掌握，通常 30 分钟就能把电脑组装好。
+- Docker 容器：基本会用。
 - 其他软件：会使用 `tmux`、`tar`、`nano`、`neovim`、`git`、`anki`、`curl`、`nginx` 等软件。
 
 ## AI 使用能力
 
-小铃早在 2023 年 3 月就开始接触 AI 了，最初用的是非官方站点的 GPT-4。如今，她已经用过官方或非官方站点的 GPT、Claude、DeepSeek 等大语言模型，最常用的模型是 GPT-5.5、Claude Opus 4.8、DeepSeek V4 Pro。
+小铃早在 2023 年 3 月就开始接触 AI 了，最初用的是非官方站点的 GPT-4。如今，她已经用过官方或非官方站点的 GPT、Claude、DeepSeek 等大语言模型，在 2026 年 9 月和 10 月出，她最常用的模型是 GPT-6.1、Claude Opus 5.5、DeepSeek V4.1 Flash。
 
 另外，小铃还用过非官方站点的 Midjourney、GPT Image 2 等图片生成模型用于生成图片。
 
-小铃还写过一些调用了 DeepSeek API 的 Python 脚本，并且还用过一款安装在 VS Code 上的 AI 编程插件 Cline，以及由 Anthropic 公司推出的终端 AI 编程助手 Claude Code。
+小铃还写过一些调用了 DeepSeek API 的 Python 脚本，并且还用过一款安装在 VS Code 上的 AI 编程插件 Cline，以及由 Anthropic 公司推出的终端 AI 编程助手 Claude Code。此外，她有时候也用 pi――一个以 CLI 方式运行的 AI 编程助手。
