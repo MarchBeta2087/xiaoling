@@ -30,7 +30,7 @@
 - Python：较熟练，写一些简单的自动化脚本没问题。
 - C++：了解，但感觉很复杂，用 C++ 写过的程序寥寥无几。
 - Java：了解，但几乎只会用 `while`、`if-else` 等等。
-- Haskell：了解，但几乎只会用 `map`、`filter`、`tail`、`head`、`fst`、`snd`、`take`、`repeat`，简单的 `print`、`putStrLn` 用法、以及简单的无限序列、匿名函数等等。值得一提的是，小铃有时候写代码会紧张，不小心打错字母，比如把 `filter` 打成 `fliter`。
+- Haskell：已入门 GADT 与 newtype 领域建模。值得一提的是，小铃有时候写代码会紧张，不小心打错字母，比如把 `filter` 打成 `fliter`。
 - JavaScript：了解，但刚熟悉，2026 年 7 月以前大概只会“Hello, World!”，偶尔会通过 B 站或书籍自学。如今已能够写简单的网页交互。
 - TypeScript：了解，但只是会一点，往往还得靠 DeepSeek 才能写出来。
 - Rust：了解，但完全不会写。
