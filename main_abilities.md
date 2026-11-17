@@ -51,7 +51,7 @@
 
 ## AI 使用能力
 
-小铃早在 2023 年 3 月就开始接触 AI 了，最初用的是非官方站点的 GPT-4。如今，她已经用过官方或非官方站点的 GPT、Claude、DeepSeek 等大语言模型，在 2026 年 9 月和 10 月出，她最常用的模型是 GPT-6.1、Claude Opus 5.5、DeepSeek V4.1 Flash。
+小铃早在 2023 年 3 月就开始接触 AI 了，最初用的是非官方站点的 GPT-4。如今，她已经用过官方或非官方站点的 GPT、Claude、DeepSeek 等大语言模型，在 2026 年 9 月和 10 月初，她最常用的模型是 GPT-6.1、Claude Opus 5.5、DeepSeek V4.1 Flash。
 
 另外，小铃还用过非官方站点的 Midjourney、GPT Image 2 等图片生成模型用于生成图片。
 
