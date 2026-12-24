@@ -4,3 +4,6 @@
 !*.md
 !meta.json
 !.gitignore
+!LICENSE
+!LICENSE-MIT
+!text_packager.py
